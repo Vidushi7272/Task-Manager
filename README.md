@@ -4,6 +4,19 @@ A console-based Task Manager application built using **Java and MySQL (JDBC)**.
 This project focuses on task organization using **priority-based ordering** and dynamic sorting.
 
 ---
+## 📌 Overview
+
+A CLI-based Task Manager built using Java and JDBC that allows users to manage tasks efficiently with dynamic priority reordering.
+
+💡 Key Highlight:
+Implements a custom priority system where tasks are reordered in real-time using a position-based algorithm, ensuring no duplicate priorities and consistent ordering.
+## 🎥 Sample Output
+
+[ ] 1 | 101 | 2026-04-20 | Study DSA
+desc: Practice arrays
+
+[✔] 2 | 102 | 2026-04-21 | Complete project
+desc: Task Manager
 
 ## 🚀 Features
 
